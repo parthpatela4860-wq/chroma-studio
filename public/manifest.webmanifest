@@ -1,0 +1,19 @@
+{
+  "name": "CHROMA STUDIO",
+  "short_name": "Chroma Studio",
+  "description": "Your Colors. Your Vision. Premium on-device photo editing studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e0f12",
+  "theme_color": "#0e0f12",
+  "orientation": "any",
+  "categories": ["photo", "graphics", "productivity"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
